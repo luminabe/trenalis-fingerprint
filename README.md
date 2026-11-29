@@ -14,3 +14,10 @@ store (UTF-8)), leaves in path order; node = SHA-256(0x01 || left || right); a t
 of two below n; an empty day's root is SHA-256 of nothing. A file's commit date is when it was published: a root published
 later than the night after its day (the first ones, from 19 October 2026, were made each night and published together when
 this repository was set up) proves only that it has not changed since it was published.
+
+**Timestamps.** Beside each day's file is an OpenTimestamps proof, `anchors/<year>/<day>.json.ots`. It proves that the file,
+byte for byte, existed when a given Bitcoin block was mined, and it rests on Bitcoin alone. Trenalis stamps each file within
+hours of publishing it, through the public OpenTimestamps calendars; the proof is complete a few hours later, once a calendar
+has put it in a Bitcoin block. To check one, put the file and its proof in one folder and run `ots verify <day>.json.ots` (the
+OpenTimestamps client), or open both at opentimestamps.org. The files from 19 October to 28 November 2026 were stamped on 29
+November 2026, so their proofs date them only from then; this repository's history shows when each was first published.
