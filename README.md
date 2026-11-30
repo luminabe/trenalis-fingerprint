@@ -21,3 +21,8 @@ hours of publishing it, through the public OpenTimestamps calendars; the proof i
 has put it in a Bitcoin block. To check one, put the file and its proof in one folder and run `ots verify <day>.json.ots` (the
 OpenTimestamps client), or open both at opentimestamps.org. The files from 19 October to 28 November 2026 were stamped on 29
 November 2026, so their proofs date them only from then; this repository's history shows when each was first published.
+
+**Reports Trenalis issues.** From 30 November 2026, each file of each report Trenalis issues is also in the root of the day it
+was issued, as a leaf made from a salted hash of the file: leaf = SHA-256(0x00 || h || "issued_report/" + h in hex), where h =
+SHA-256(salt || SHA-256(file)) and the salt is 32 random bytes. Only someone holding the file and its salt can say which leaf
+is theirs; the leaves tell no one else anything. Such a day's file says so in its method.
