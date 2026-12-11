@@ -1,0 +1,9 @@
+{
+ "day": "2026-12-10",
+ "root": "75651a512e54ec721ae73cd78ab454adcc8cf291c2324fc3a546c092a1e4f12c",
+ "files": 712,
+ "method": "rfc6962-sha256; leaf = sha256(0x00 || file sha256 || path); leaves in path order",
+ "previous_root": "b629df513c862ebb8bbdb6c9fbbd43d18f209a82af30e8cba1a26683f95195b9",
+ "made_at": "2026-12-11T00:22:49.410516+00:00",
+ "verify": "RFC 6962 inclusion proofs from Trenalis (scripts/audit/fingerprint.py prove / verify)"
+}
